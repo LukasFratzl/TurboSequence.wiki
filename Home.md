@@ -16,9 +16,6 @@ Turbo Sequence is using bones to animate the meshes, which allow IK and Sockets 
 Turbo Sequence is a Plugin for Unreal Engine 5 which is Open Source with the MIT License.
 The advantage point from using VATs is the fact that Turbo Sequence is using bone joint bending instead of pre-computed animations, which allows runtime bone joint bending like IK or Sockets.
 Turbo Sequence is trying to use Draw-Calls per archetype efficiently and not per instance, which has an advantage point compared to traditional Skeletal Meshes.
-TS is optimized for crowds around 10k - 50k, if you need more units, use VATs, Turbo Sequence is build for combining Animation Quality with Modern Rendering which mean it is just as fast as the Quality of Bone joint bending allows it.
-
-<br/>
 
 _*Traditional Rendering:*_
 ```
@@ -44,6 +41,8 @@ Base mesh data -> Draw call
                   v
                   Rendered instances
 ```
+
+TS is optimized for crowds around 10k - 50k, if you need more units, use VATs, Turbo Sequence is build for combining Animation Quality with Modern Rendering which mean it is just as fast as the Quality of Bone joint bending allows it.
 
 ## Features
 
