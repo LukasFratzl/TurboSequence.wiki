@@ -1,3 +1,5 @@
+<object name="foo" type="text/html" data="foo.inc"></object>
+
 # Turbo Sequence Overview
 
 [![License](https://img.shields.io/badge/License-MIT-blue)](#license)
