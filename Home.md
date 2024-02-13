@@ -9,11 +9,11 @@ Turbo Sequence is build to support a modern way to render Skeletal Meshes.
 It's using GPU Instancing with Niagara to manage Draw-Calls efficiently, which are mostly the bottleneck of traditional rendering systems.
 Turbo Sequence is using bones to animate the meshes, which allow IK and Sockets and Layer Mask Blending per Bone.
 
-![A Crowd](Docs/TurbosequenceOverview.gif)
+![A Crowd](TS_WikiResources/TurbosequenceOverview.gif)
 
 ## What is Turbo Sequence
 
-Turbo Sequence is a Plugin for Unreal Engine 5 which is Open Source with the MIT License.
+Turbo Sequence is a Plugin for Unreal Engine 5 which is Open Source with the MIT Licence.
 The advantage point from using VATs is the fact that Turbo Sequence is using bone joint bending instead of pre-computed animations, which allows runtime bone joint bending like IK or Sockets.
 Turbo Sequence is trying to use Draw-Calls per archetype efficiently and not per instance, which has an advantage point compared to traditional Skeletal Meshes.
 
