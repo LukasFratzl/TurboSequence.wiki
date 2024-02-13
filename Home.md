@@ -101,7 +101,7 @@ Navigate to the [Releases](https://github.com/LukasFratzl/Turbo-Sequence/release
 
 Inside Unreal Engine, navigate to `..\Plugins\TurboSequence\Content\Demo` and play through the demos, there is no additional setup required.
 
-## Documentation
+## Docs
 
 The official documentation and API can be found here:
 <div align="center">
