@@ -1,4 +1,4 @@
-## Control Panel
+# Control Panel
 
 ### How to show the Control Panel
 
@@ -7,10 +7,6 @@ The Control Panel can get accessed from the dropdown menu.
 
 ![ShowCP](https://github.com/LukasFratzl/Turbo-Sequence/blob/main/TS_WikiResources/ShowControlPanel.png)
 
-Which opens the control panel, and it looks something like this:
-
-![Control Panel Look](https://github.com/LukasFratzl/Turbo-Sequence/blob/main/TS_WikiResources/ControlPanelLook.png)
-
 It contains out of 3 sections:
 - Reference Section
 - Generate Setion
@@ -18,14 +14,14 @@ It contains out of 3 sections:
 
 It goes like; Reference the Mesh Asset, Generate The Mesh and optional tweak settings
 
-### Reference Section
+## Reference Section
 
 The Reference Section is a key part of Turbo Sequence.
 It requires a Mesh Asset, without it nothing works in the Control Panel, you can create a Mesh Asset by right click in the content browser of UE.
 
 ![Control Panel Reference Section](https://github.com/LukasFratzl/Turbo-Sequence/blob/main/TS_WikiResources/ControlPanelReference.png)
 
-### Generate Section
+## Generate Section
 
 Turbo Sequence works this way:
 It does render a Static Mesh Model with Niagara, and the Material is deforming the Vertices of this Static Mesh to make it animate.
@@ -37,3 +33,12 @@ So the Generate Section is making several steps:
 - It lets you define a Skeletal Mesh Archetype for the generation (The Model you like to animate)
 - It Generates Static Mesh, Level of Details based on your selection, 8–13 is a good range
 - It writes Bone Info and Skin Weights into the Mesh Asset
+
+After generating your model successfully, it should be ready for using it.
+
+## Tweak Section
+
+The tweaks section is optional, sometimes you need to tweak the texture size to fit your personal mesh targets.
+It highly depends on your target device, sometimes it makes sense to lower or higher it, but it always should be as close as possible to your target.
+
+![Control Panel Tweaks Section](https://github.com/LukasFratzl/Turbo-Sequence/blob/main/TS_WikiResources/ControlPanelTweaks.png)
