@@ -1,3 +1,26 @@
+# New Mesh Checklist
+
+Skeletal Meshes are not compatible with Turbo Sequence, every skeletal mesh has to get converted into a Turbo Sequence Mesh Asset.
+
+Here is a little checklist from the import of the Mesh to the production ready Turbo Sequence Mesh:
+
+### 1) Create a Material
+
+- Materials for Turbo Sequence need to have the Turbo Sequence Position offset node plugged into the World Position Offset Pin
+- The Material should have a Turbo Sequence Normal Calculation, there is Tangent space and World Space, optional Flat Normals
+- Turbo Sequence use Niagara Static Meshes to render the Instances, which mean the Material needs to have the Niagara Mesh Particle render feature
+- Assign the Material to your Archetype Skeletal Mesh Character
+
+### 2) Create the Static Meshes
+
+- Open the Turbo Sequence Control Panel and follow the instructions until you generate the Mesh
+
+### 3) Write or Use an Animation Controller
+
+- Open the Feature Demo and replace the Manny mesh with your fresh created mesh asset
+
+# Materials
+
 # Control Panel
 
 ### How to show the Control Panel
@@ -42,3 +65,5 @@ The tweaks section is optional, sometimes you need to tweak the texture size to 
 It highly depends on your target device, sometimes it makes sense to lower or higher it, but it always should be as close as possible to your target.
 
 ![Control Panel Tweaks Section](https://github.com/LukasFratzl/Turbo-Sequence/blob/main/TS_WikiResources/ControlPanelTweaks.png)
+
+# Mesh Assets
