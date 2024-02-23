@@ -18,7 +18,7 @@ Here is a little checklist from the import of the Mesh to the production ready T
 ### 3) Write or Use an Animation Controller
 
 - Navigate to Plugins\TurboSequence\Resources and find BP_TurboSequence_MeshTester_Lf, drag and drop it into your map and assign the mesh
-- Most Projects need to write specific Animation Controllers, in this case there is a C++ API
+- Most Projects need to write specific Animation Controllers, in this case there is a C++ API -> Here
 
 # Materials
 
@@ -79,3 +79,10 @@ It highly depends on your target device, sometimes it makes sense to lower or hi
 ![Control Panel Tweaks Section](https://github.com/LukasFratzl/Turbo-Sequence/blob/main/TS_WikiResources/ControlPanelTweaks.png)
 
 # Mesh Assets
+
+Mesh Assets are Data Assets which store info about the Mesh, like all TS Mesh properties and Level of Details and hidden data like Skin Weights, Bone Indices for working with CPU and GPU.
+
+![Mesh Asset](https://github.com/LukasFratzl/Turbo-Sequence/blob/main/TS_WikiResources/MeshAssetExample.png)
+
+When Tweaking the Mesh Asset, you can optimize a lot of CPU and GPU Times by simply iterate over adjusting the settings and play testing.
+Some Performance, best practices can be found Here.
