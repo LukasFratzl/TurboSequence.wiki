@@ -21,6 +21,17 @@ Here is a little checklist from the import of the Mesh to the production ready T
 
 # Materials
 
+The Material needs to support Niagara Mesh Particles, it needs a World Position Offset Pin.
+
+Here a default Turbo Sequence Material, the most minimal way:
+
+![Most Minimal Material](https://github.com/LukasFratzl/Turbo-Sequence/blob/main/TS_WikiResources/MostMinimalTSMaterial.png)
+
+Turbo Sequence comes with prebuild Materials Functions, the use case is somehow clear by title.
+
+![Material Function](https://github.com/LukasFratzl/Turbo-Sequence/blob/main/TS_WikiResources/MaterialFunctions.png)
+
+
 # Control Panel
 
 ### How to show the Control Panel
