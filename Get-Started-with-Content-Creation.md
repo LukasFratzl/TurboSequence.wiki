@@ -18,7 +18,7 @@ Here is a little checklist from the import of the Mesh to the production-ready T
 ### 3) Write or Use an Animation Controller
 
 - Navigate to Plugins\TurboSequence\Resources and find BP_TurboSequence_MeshTester_Lf, drag and drop it into your map and assign the mesh
-- Most Projects need to write specific Animation Controllers, in this case, there is a C++ API -> Here
+- Most Projects need to write specific Animation Controllers, in this case, there is a C++ API -> [Here](https://github.com/LukasFratzl/Turbo-Sequence/wiki/Get-Started-with-the-Scripting-API)
 
 # Materials
 
