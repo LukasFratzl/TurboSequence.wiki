@@ -17,7 +17,7 @@ Here is a little checklist from the import of the Mesh to the production ready T
 
 ### 3) Write or Use an Animation Controller
 
-- Open the Feature Demo and replace the Manny mesh with your fresh created mesh asset
+- Open the Feature Demo and replace the Manny mesh with your fresh created mesh asset on, BP_TurboSequence_FeaturesDemo_Lf or BP_TurboSequence_Demo_Lf
 
 # Materials
 
