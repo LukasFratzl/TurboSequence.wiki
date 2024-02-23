@@ -86,4 +86,4 @@ Mesh Assets are Data Assets that store info about the Mesh, like all TS Mesh pro
 ![Mesh Asset](https://github.com/LukasFratzl/Turbo-Sequence/blob/main/TS_WikiResources/MeshAssetExample.png)
 
 When Tweaking the Mesh Asset, you can optimize a lot of CPU and GPU Times by simply iterating over, adjusting the settings and play testing.
-Some performance optimization best practices can be found Here.
+Some performance optimization best practices can be found [Here](https://github.com/LukasFratzl/Turbo-Sequence/wiki/Performance-Optimization-Guidelines).
