@@ -17,7 +17,8 @@ Here is a little checklist from the import of the Mesh to the production ready T
 
 ### 3) Write or Use an Animation Controller
 
-- Open the Feature Demo and replace the Manny mesh with your fresh created mesh asset on, BP_TurboSequence_FeaturesDemo_Lf or BP_TurboSequence_Demo_Lf
+- Navigate to Plugins\TurboSequence\Resources and find BP_TurboSequence_MeshTester_Lf, drag and drop it into your map and assign the mesh
+- Most Projects need to write specific Animation Controllers, in this case there is a C++ API
 
 # Materials
 
