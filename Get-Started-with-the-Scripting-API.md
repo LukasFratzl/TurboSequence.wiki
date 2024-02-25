@@ -129,7 +129,7 @@ ECS is totally fine, you can update all instances in an ECS Loop, however make s
 ```cpp
 ATurboSequence_Manager_Lf::SolveMeshes_GameThread(DeltaTime, GetWorld(), UpdateContext);
 ```
-just one time and in the game thread
+one time per update group, one time a frame
 
 ## Update Groups
 
@@ -183,3 +183,10 @@ ATurboSequence_Manager_Lf::RemoveInstanceFromUpdateGroup_Concurrent(MeshUpdateCo
 ```
 
 NOTE: It's self-managed for more control, that means you have to add and remove it yourself when adding and removing an instance.
+
+## API References
+
+The whole Turbo Sequence API is inside 2 Files:
+
+- `TurboSequence_Manager_Lf.h` which contains all Functions and can be found [here] in the Repo
+- `TurboSequence_MinimalData_Lf.h` which contains the top level structures of the API, which can be found [here] in the Repo
