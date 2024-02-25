@@ -174,7 +174,6 @@ With this way, it's possible to increase the number of instances in the map up t
 
 In order to add an instance to an Update Group, you call:
 ```cpp
-// Add it so an Update Group to solve it later in groups
 ATurboSequence_Manager_Lf::AddInstanceToUpdateGroup_Concurrent(MeshUpdateContext.GroupIndex, Instance);
 ```
 
