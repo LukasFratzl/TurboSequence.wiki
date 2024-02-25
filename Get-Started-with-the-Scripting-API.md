@@ -133,6 +133,7 @@ one time per update group, one time a frame
 
 ## Update Groups
 
+This is optional and only needed if you encounter too high CPU Times
 In order to get better CPU Times, the instances can get updated in Update Groups, which mean:
 ```
 +--------------------+
