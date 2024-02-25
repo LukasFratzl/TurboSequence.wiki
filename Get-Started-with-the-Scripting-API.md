@@ -10,16 +10,16 @@ In order to get started, here is the most minimal basic setup which every Animat
 #include "CoreMinimal.h"
 #include "TurboSequence_MinimalData_Lf.h"
 #include "GameFramework/Actor.h"
-#include "TurboSequence_MeshTester_Lf.generated.h"
+#include "ADemoMeshTester.generated.h"
 
 UCLASS()
-class TURBOSEQUENCE_LF_API ATurboSequence_MeshTester_Lf : public AActor
+class TURBOSEQUENCE_LF_API ADemoMeshTester : public AActor
 {
 	GENERATED_BODY()
 
 public:
 	// Sets default values for this actor's properties
-	ATurboSequence_MeshTester_Lf();
+	ADemoMeshTester();
 
 protected:
 	// Called when the game starts or when spawned
@@ -45,20 +45,20 @@ public:
 
 .cpp:
 ```cpp
-#include "TurboSequence_MeshTester_Lf.h"
+#include "ADemoMeshTester.h"
 
 #include "TurboSequence_Manager_Lf.h"
 
 
 // Sets default values
-ATurboSequence_MeshTester_Lf::ATurboSequence_MeshTester_Lf()
+ADemoMeshTester::ADemoMeshTester()
 {
 	// Set this actor to call Tick() every frame.  You can turn this off to improve performance if you don't need it.
 	PrimaryActorTick.bCanEverTick = true;
 }
 
 // Called when the game starts or when spawned
-void ATurboSequence_MeshTester_Lf::BeginPlay()
+void ADemoMeshTester::BeginPlay()
 {
 	Super::BeginPlay();
 
@@ -76,7 +76,7 @@ void ATurboSequence_MeshTester_Lf::BeginPlay()
 }
 
 // Called every frame
-void ATurboSequence_MeshTester_Lf::Tick(float DeltaTime)
+void ADemoMeshTester::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
 
