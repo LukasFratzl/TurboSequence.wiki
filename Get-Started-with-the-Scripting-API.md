@@ -141,7 +141,7 @@ In order to get better CPU Times, the instances can get updated in Update Groups
       |
       v
 +--------------------+
-| Frame Ends         |
+| Frame 1 Ends       |
 +--------------------+
       |
       v
@@ -151,7 +151,7 @@ In order to get better CPU Times, the instances can get updated in Update Groups
       |
       v
 +--------------------+
-| Frame Ends         |
+| Frame 2 Ends       |
 +--------------------+
       |
       v
@@ -161,7 +161,7 @@ In order to get better CPU Times, the instances can get updated in Update Groups
       |
       v
 +--------------------+
-| Frame Ends         |
+| Frame N Ends       |
 +--------------------+
       |
       v
