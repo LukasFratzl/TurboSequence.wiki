@@ -67,7 +67,7 @@ void ADemoMeshTester::BeginPlay()
 	// When the Mesh Instance is valid, do stuff with it..
 	if (Instance.IsMeshDataValid())
 	{
-		// Add it so an Update Group to solve it later in groups
+		// Add it to an Update Group to solve it later in groups
 		ATurboSequence_Manager_Lf::AddInstanceToUpdateGroup_Concurrent(0, Instance);
 
 		// PLay an animation with the settings
@@ -101,7 +101,7 @@ TS best practice of writing the code structure is like following:
 // Code Flow
 
 +--------------------+
-| Game Thread Logic..|           |
+| Game Thread Logic..|
 +--------------------+
       |
       v
@@ -117,7 +117,7 @@ TS best practice of writing the code structure is like following:
       |
       v
 +--------------------+
-| Game Thread Logic..|           |
+| Game Thread Logic..|
 +--------------------+
       |
       v
@@ -183,6 +183,8 @@ ATurboSequence_Manager_Lf::RemoveInstanceFromUpdateGroup_Concurrent(MeshUpdateCo
 ```
 
 NOTE: It's self-managed for more control, that means you have to add and remove it yourself when adding and removing an instance.
+
+- When Having multiple Update Groups, the DeltaTime is too small which mean you have to Accumulate it over the frames which are not part of this Group
 
 ## API References
 
