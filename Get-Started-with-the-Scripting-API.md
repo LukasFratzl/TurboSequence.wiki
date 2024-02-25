@@ -183,4 +183,4 @@ To remove one instance to a group call:
 ATurboSequence_Manager_Lf::RemoveInstanceFromUpdateGroup_Concurrent(MeshUpdateContext.GroupIndex, Instance);
 ```
 
-NOTE: It's self-managed for more control that means you have to add and remove it yourself when adding and removing an instance.
+NOTE: It's self-managed for more control, that means you have to add and remove it yourself when adding and removing an instance.
