@@ -91,3 +91,96 @@ void ADemoMeshTester::Tick(float DeltaTime)
 	ATurboSequence_Manager_Lf::SolveMeshes_GameThread(DeltaTime, GetWorld(), UpdateContext);
 }
 ```
+This code above will generate one Mesh Instance and play an animation to solve it.
+
+# Code Structure
+
+TS best practice of writing the code structure is like following:
+```
+
+// Code Flow
+
++--------------------+
+| Game Thread Logic..|           |
++--------------------+
+      |
+      v
++--------------------+
+| for loop (all     |
+|     instances)    |
++--------------------+
+      |
+      v
++--------------------+
+| Solve Update Group |
++--------------------+
+      |
+      v
++--------------------+
+| Game Thread Logic..|           |
++--------------------+
+      |
+      v
+```
+
+So basically, you update all instance at once, in a big loop which can be multithreaded and after this loop ends you need to solve the animations per update group.
+
+ECS is totally fine, you can update all instances in an ECS Loop, however make sure to call
+```cpp
+ATurboSequence_Manager_Lf::SolveMeshes_GameThread(DeltaTime, GetWorld(), UpdateContext);
+```
+just one time and in the game thread
+
+## Update Groups
+
+In order to get better CPU Times, the instances can get updated in Update Groups, which mean:
+```
++--------------------+
+| Group 1            |
++--------------------+
+      |
+      v
++--------------------+
+| Frame Ends         |
++--------------------+
+      |
+      v
++--------------------+
+| Group 2            |
++--------------------+
+      |
+      v
++--------------------+
+| Frame Ends         |
++--------------------+
+      |
+      v
++--------------------+
+| Group N            |
++--------------------+
+      |
+      v
++--------------------+
+| Frame Ends         |
++--------------------+
+      |
+      v
+```
+It will make Group 1 Lag N Amounts of Frames behind the current Frame Group, which will look like slow update rates of the Animations, however if the Units are 50 Meters away from the Camera, the "Lag" is not noticeable.
+
+With this way, it's possible to increase the number of instances in the map up to 200k or more, depending on the target device.
+
+**Update Groups are not managed by the system, you have to design the logic yourself**
+
+In order to add an instance to an Update Group, you call:
+```cpp
+// Add it so an Update Group to solve it later in groups
+ATurboSequence_Manager_Lf::AddInstanceToUpdateGroup_Concurrent(MeshUpdateContext.GroupIndex, Instance);
+```
+
+To remove one instance to a group call:
+```cpp
+ATurboSequence_Manager_Lf::RemoveInstanceFromUpdateGroup_Concurrent(MeshUpdateContext.GroupIndex, Instance);
+```
+
+NOTE: It's self-managed for more control that means you have to add and remove it yourself when adding and removing an instance.
