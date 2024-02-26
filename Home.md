@@ -80,45 +80,9 @@ TS is optimized for crowds around 10k - 50k, if you need more units, use VATs, T
  * A Blueprint API Exists, but I highly recommend using the C++ API because it's so much faster.
  * Only Windows and Linux are supported, Not IOS and Android or Mac.
 
-## Quick Start Guide
+## Links
+- [https://github.com/LukasFratzl/Turbo-Sequence/wiki/Get-Started-with-Content-Creation](Get Started with Content Creation)
+- [https://github.com/LukasFratzl/Turbo-Sequence/wiki/Get-Started-with-the-Scripting-API](Get Started with the Scripting API)
+- [https://github.com/LukasFratzl/Turbo-Sequence/wiki/Performance-Optimization-Guidelines](Performance Optimization Guidelines)
 
-1. Download Turbo Sequence
-2. Install Turbo Sequence in your UE project in the Plugin Folder
-3. Open the Feature Demo Map and press Play
-4. Navigate to the Wiki to get started with the API
 
-#### Download Turbo Sequence:
-
-Navigate to the [Releases](https://github.com/LukasFratzl/Turbo-Sequence/releases) and download the source of your Unreal Engine Version
-
-#### Install Turbo Sequence:
-
-- Extract the TS Release on your Computer
-- Copy the extracted Root folder to the Plugin folder of your UE project.
-- Compile the Project and open it in Unreal Engine
-
-#### Demo
-
-Inside Unreal Engine, navigate to `..\Plugins\TurboSequence\Content\Demo` and play through the demos; there is no additional setup required.
-
-## Docs
-
-The official documentation and API can be found here:
-<div align="center">
-
-[![view - Documentation](https://img.shields.io/badge/view-Documentation-blue?style=for-the-badge)](https://github.com/LukasFratzl/Turbo-Sequence/wiki)
-
-</div>
-
-## Support and Responsibility
-
-Turbo Sequence is a Hobby Project, nothing commercial behind the Repo, the Contributors are not responsible for solving bugs for users of Turbo Sequence, features may or may not come; if you really need a specific feature, please fork the Repo and build your own system on top of it; and optional create a pull request if you really think it should be part of the original Turbo Sequence Repo.
-
-If you encounter a bug, create an issue and when I have the time, I try to respond to it.
-
-## Contribution
-
-Contributions are welcome; if you want to contribute, Fork the Repo, create an Exp Branch, and create a Pull Request from the Exp Branch.
-Pull requests need to be reviewed to maintain the quality standards of this Repo in terms of runtime performance and the UE Coding Standards.
-
-[![forks - Turbo-Sequence](https://img.shields.io/github/forks/LukasFratzl/Turbo-Sequence?style=social)](https://github.com/LukasFratzl/Turbo-Sequence)
