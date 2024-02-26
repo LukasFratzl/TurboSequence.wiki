@@ -19,7 +19,7 @@ Here some performance optimization guidelines:
 - Use C++ Instead of BP
 
 ### Content Creation
-- Use max 30-75 bones on the Mesh
+- Use max 30–75 bones on the Mesh
 
 # GPU Time
 
@@ -34,11 +34,22 @@ Here some performance optimization guidelines:
 - In the Tweak Section, make sure the Textures having good dimensions
 
 ### Content Creation
+- Use max 30–75 bones on the Mesh
 - Make sure the Material you use is optimized, because the Vertex Skinning of the Vertices is a heavy operation
 - Use less geometry for the mesh, you can exclude LODs from the system in the Mesh Asset, most of the Time LOD 2 or 3 is good enough for the 1st LOD
 
 ### Draw Calls
-Having 2 Material on the Mesh meaning, there are 2 Mesh Section under the hood: 
+Having 2 Material on the Mesh meaning, there are 2 Mesh Sections under the hood: 
 - One Archetype with 1 Mesh Section is generating 1 Draw call, with 4 Mesh Sections, 4 Draw Calls
 - Individual Instances don't create draw calls
 - Keep the Instances count high but keep the Archetype count low
+
+# Memory
+- Instances create CPU and GPU Memory
+- More Animations Create More Memory on the CPU and GPU
+- Increase `Time Between Animation Library Frames` to the most acceptable value to increase FPS
+
+### Collecting Garbage
+When Solving the Meshes in code, there is an option to Collect Garbage:
+Turbo Sequence is Allocating Animation Data which gets pushed every frame into the GPU, this data will increase to async load the Animation.
+On many animations or on meshes with many bones it makes sense to collect garbage, when the amount of Bones are smaller of the Mesh and/or there are not many animations used, not collecting garbage can be faster.
