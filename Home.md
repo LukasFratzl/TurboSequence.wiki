@@ -81,8 +81,8 @@ TS is optimized for crowds around 10k - 50k, if you need more units, use VATs, T
  * Only Windows and Linux are supported, Not IOS and Android or Mac.
 
 ## Links
-- [https://github.com/LukasFratzl/Turbo-Sequence/wiki/Get-Started-with-Content-Creation](Get Started with Content Creation)
-- [https://github.com/LukasFratzl/Turbo-Sequence/wiki/Get-Started-with-the-Scripting-API](Get Started with the Scripting API)
-- [https://github.com/LukasFratzl/Turbo-Sequence/wiki/Performance-Optimization-Guidelines](Performance Optimization Guidelines)
+-[https://github.com/LukasFratzl/Turbo-Sequence/wiki/Get-Started-with-Content-Creation](Get Started with Content Creation)
+-[https://github.com/LukasFratzl/Turbo-Sequence/wiki/Get-Started-with-the-Scripting-API](Get Started with the Scripting API)
+-[https://github.com/LukasFratzl/Turbo-Sequence/wiki/Performance-Optimization-Guidelines](Performance Optimization Guidelines)
 
 
