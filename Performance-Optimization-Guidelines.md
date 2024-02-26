@@ -17,3 +17,28 @@ Here some performance optimization guidelines:
 - Use Multiple Update Groups, Updated Groups, when using correctly are the most powerful optimization technique in TS
 - Multi-Thread the controller, 95% of all functions are Threadsafe
 - Use C++ Instead of BP
+
+### Content Creation
+- Use max 30-75 bones on the Mesh
+
+# GPU Time
+
+### Mesh Asset
+- Increase `Time Between Animation Library Frames` to the most acceptable value
+- Decrease `Highest Detail Draw Distance`
+- Increase `Auto Lod Ratio`
+- Disable Animations for High Distance LODs, do you really need to Animate LOD 14 which is 800 Meters away from the camera?
+
+### Control Panel
+- Make sure the Mesh has enough LODs, there is no performance downside using too many LODs, it may look wrong having just a quad on the last LOD
+- In the Tweak Section, make sure the Textures having good dimensions
+
+### Content Creation
+- Make sure the Material you use is optimized, because the Vertex Skinning of the Vertices is a heavy operation
+- Use less geometry for the mesh, you can exclude LODs from the system in the Mesh Asset, most of the Time LOD 2 or 3 is good enough for the 1st LOD
+
+### Draw Calls
+Having 2 Material on the Mesh meaning, there are 2 Mesh Section under the hood: 
+- One Archetype with 1 Mesh Section is generating 1 Draw call, with 4 Mesh Sections, 4 Draw Calls
+- Individual Instances don't create draw calls
+- Keep the Instances count high but keep the Archetype count low
