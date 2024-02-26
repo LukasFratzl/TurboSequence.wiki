@@ -44,45 +44,4 @@ Base mesh data -> Draw call
 
 TS is optimized for crowds around 10k - 50k, if you need more units, use VATs, Turbo Sequence is built to combine Animation Quality with Modern Rendering which means it is just as fast as the Quality of Bone joint bending allows it.
 
-## Features
-
-* Playing Animations
-* Stop Animation
-* Get IK Transform
-* Set IK Transform
-* Tweak Animation ( Speed, Weight, Start/End Transition )
-* Most Possible Skeleton Rig Support without Bugs
-* Blend Spaces
-* Switch Material
-* Switch Mesh
-* Editor UI
-* Windows Support
-* Linux Support
-* Dynamic Chunked Async Animation Loading
-* Get Socket Transform
-* Get Animation Curves
-* Root Motion
-* Animation Layer Masks Per Bone
-* Optimization: 16 or 32 bit Textures
-* Optimization: Smart Vertex iterations on the Material
-* Optimization: Update Groups
-* Smooth, Flat Normals
-* Level Of Details
-* Multi-Mesh-Character Animations
-* Blueprint Support
-* Hybrid Animation Mode between the UE System and the TS System
-* Add Instances
-* Remove instances
-* Per Instance Custom Data
-
-## Limits
- * Blueprint-only projects are not supported.
- * A Blueprint API Exists, but I highly recommend using the C++ API because it's so much faster.
- * Only Windows and Linux are supported, Not IOS and Android or Mac.
-
-## Links
--[https://github.com/LukasFratzl/Turbo-Sequence/wiki/Get-Started-with-Content-Creation](Get Started with Content Creation)
--[https://github.com/LukasFratzl/Turbo-Sequence/wiki/Get-Started-with-the-Scripting-API](Get Started with the Scripting API)
--[https://github.com/LukasFratzl/Turbo-Sequence/wiki/Performance-Optimization-Guidelines](Performance Optimization Guidelines)
-
 
