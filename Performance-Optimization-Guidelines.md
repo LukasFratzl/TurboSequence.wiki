@@ -15,7 +15,7 @@ Here some performance optimization guidelines:
 ### Animation Controller
 - Solve the Animations just one time per frame when having just one Update Group
 - Use Multiple Update Groups, Updated Groups, when using correctly are the most powerful optimization technique in TS
-- Multi-Thread the controller, 95% of all functions are Threadsafe
+- Multi-Thread the controller; 95% of all functions are Thread safe
 - Use C++ Instead of BP
 
 ### Content Creation
