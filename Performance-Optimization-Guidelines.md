@@ -12,3 +12,8 @@ Here some performance optimization guidelines:
 - Increase `Auto Lod Ratio`
 - Disable Animations for High Distance LODs, do you really need to Animate LOD 14 which is 800 Meters away from the camera?
 
+### Animation Controller
+- Solve the Animations just one time per frame when having just one Update Group
+- Use Multiple Update Groups, Updated Groups, when using correctly are the most powerful optimization technique in TS
+- Multi-Thread the controller, 95% of all functions are Threadsafe
+- Use C++ Instead of BP
