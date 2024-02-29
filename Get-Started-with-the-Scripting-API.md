@@ -192,5 +192,5 @@ NOTE: It's self-managed for more control, that means you have to add and remove 
 
 The whole Turbo Sequence API is inside 2 Files:
 
-- `TurboSequence_Manager_Lf.h` which contains all Functions and can be found [here] in the Repo
-- `TurboSequence_MinimalData_Lf.h` which contains the top level structures of the API, which can be found [here] in the Repo
+- `TurboSequence_Manager_Lf.h` which contains all Functions and can be found [Here](https://github.com/LukasFratzl/TurboSequence/blob/main/Source/TurboSequence_Lf/Public/TurboSequence_Manager_Lf.h) in the Repo
+- `TurboSequence_MinimalData_Lf.h` which contains the top level structures of the API, which can be found [Here](https://github.com/LukasFratzl/TurboSequence/blob/main/Source/TurboSequence_Lf/Public/TurboSequence_MinimalData_Lf.h) in the Repo
