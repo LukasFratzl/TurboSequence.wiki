@@ -2,6 +2,7 @@ Hybrid Mode lets the developer create Unreal Engine Skeletal Meshes within Turbo
 The most common way:
 - Unreal Engine Skeletal Mesh or UE Animation Systems in a range from 0 to 40 Meter
 - Turbo Sequence Meshes with the faster Animation System in a range after this UE Systems 40 to 1000 Meters
+- Of course 40 Meters is just a value which works good, you can always tweak the ranges
 
 **The Hybrid Mode has a default fading behavior, which means it can smooth fade in and fade out between UE and TS**
 
