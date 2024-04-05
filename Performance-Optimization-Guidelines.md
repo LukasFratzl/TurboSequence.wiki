@@ -48,9 +48,3 @@ Having 2 Material on the Mesh meaning, there are 2 Mesh Sections under the hood:
 - Instances create CPU and GPU Memory
 - More Animations Create More Memory on the CPU and GPU
 - Increase `Time Between Animation Library Frames` to the most acceptable value to increase FPS
-
-### Collecting Garbage
-When Solving the Meshes in code, there is an option to Collect Garbage:
-Turbo Sequence is Allocating Animation Data which gets pushed every frame into the GPU, this data will increase to async load the Animation.
-When the amount of Bones amount of the Mesh are small, and/or there are not many animations used, collecting garbage can be faster.
-As always I can not cover all scenarios, remember to always playtest like toggle settings until the FPS look acceptable for the target device.
