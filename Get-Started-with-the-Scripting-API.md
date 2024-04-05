@@ -82,8 +82,6 @@ void ADemoMeshTester::Tick(float DeltaTime)
 
 	// Create an Update Context
 	FTurboSequence_UpdateContext_Lf UpdateContext = FTurboSequence_UpdateContext_Lf();
-	// Sometimes it makes sense to collect garbage, more info in the docs
-	UpdateContext.bCollectGarbageThisFrame = true;
 	// Here we use the same index we specified when creating the instance, more info about update groups in the docs
 	UpdateContext.GroupIndex = 0;
 
