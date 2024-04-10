@@ -12,4 +12,4 @@ The most common way:
 2. Open it, and fill out the settings.
 4. Assign the created Data Asset into one of your mesh spawn data, `FTurboSequence_MeshSpawnData_Lf` somewhere in your own animation controller where it makes sense for you.
 
-You can tweak the functionality, create a derived class from `TurboSequence_FootprintAsset_Lf` and override the functions in C++.
+You can tweak the functionality, create a derived class from `TurboSequence_FootprintAsset_Lf` and override the functions in C++, make sure the Data Asset is derived from your created override class.
