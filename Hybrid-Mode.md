@@ -8,10 +8,8 @@ The most common way:
 
 ### Default Hybrid Mode
 
-1. Create a Blueprint derived from `TurboSequence_FootprintAsset_Lf`
-2. Open it, and inside the Details Panel there is a property called `Unreal Engine Mesh Instance`, use your UE Mesh there
-3. Create the Default Behavior as shown in the picture below:
- ![Footprint behavior](https://github.com/LukasFratzl/TurboSequence/blob/main/TS_WikiResources/DefaultFootprintBehavior.png)
-4. Assign the created blueprint into one of your mesh spawn data, `FTurboSequence_MeshSpawnData_Lf` somewhere in your own animation controller where it makes sense for you
+1. Create a Data Asset derived from `TurboSequence_FootprintAsset_Lf`, or inherit `TurboSequence_FootprintAsset_Lf` from your own class, which allows modding.
+2. Open it, and fill out the settings.
+4. Assign the created Data Asset into one of your mesh spawn data, `FTurboSequence_MeshSpawnData_Lf` somewhere in your own animation controller where it makes sense for you.
 
-You can tweak the functionality how you prefer and like inside this BP or inside C++. By default, the Hybrid Mode works with a smaller ring: UE Mesh, greater ring: TS Mesh
+You can tweak the functionality, create a derived class from `TurboSequence_FootprintAsset_Lf` and override the functions in C++.
